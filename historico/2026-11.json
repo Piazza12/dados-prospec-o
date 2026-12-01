@@ -1,0 +1,845 @@
+{
+ "periodo": "2026-11",
+ "fechadoEm": "2026-12-01",
+ "metas": {
+  "Prospect1": {
+   "reunioesRealizadasMes": 42,
+   "reunioesAgendadasMes": 42,
+   "ligacoesDia": 25
+  },
+  "Prospect2": {
+   "reunioesRealizadasMes": 42,
+   "reunioesAgendadasMes": 42,
+   "ligacoesDia": 25
+  },
+  "Luis": {
+   "reunioesRealizadasMes": 57,
+   "reunioesAgendadasMes": 57,
+   "ligacoesDia": 25
+  }
+ },
+ "diasUteis": 19,
+ "dados": {
+  "Prospect1": [
+   {
+    "date": "2026-11-01",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-02",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-03",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-04",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-05",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-06",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-07",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-08",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-09",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-10",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-11",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-12",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-13",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-14",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-15",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-16",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-17",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-18",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-19",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-20",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-21",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-22",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-23",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-24",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-25",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-26",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-27",
+    "ligacoes": 920,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 25,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-28",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-29",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-30",
+    "ligacoes": 0,
+    "reunioesAgendadas": 3,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   }
+  ],
+  "Prospect2": [
+   {
+    "date": "2026-11-01",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-02",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-03",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-04",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-05",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-06",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-07",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-08",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-09",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-10",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-11",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-12",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-13",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-14",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-15",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-16",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-17",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-18",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-19",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-20",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-21",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-22",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-23",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-24",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-25",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-26",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-27",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-28",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-29",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-30",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   }
+  ],
+  "Luis": [
+   {
+    "date": "2026-11-01",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-02",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-03",
+    "ligacoes": 0,
+    "reunioesAgendadas": 2,
+    "reunioesRealizadas": 1,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-04",
+    "ligacoes": 0,
+    "reunioesAgendadas": 3,
+    "reunioesRealizadas": 3,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-05",
+    "ligacoes": 0,
+    "reunioesAgendadas": 2,
+    "reunioesRealizadas": 1,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-06",
+    "ligacoes": 0,
+    "reunioesAgendadas": 3,
+    "reunioesRealizadas": 3,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-07",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-08",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-09",
+    "ligacoes": 0,
+    "reunioesAgendadas": 4,
+    "reunioesRealizadas": 2,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-10",
+    "ligacoes": 0,
+    "reunioesAgendadas": 4,
+    "reunioesRealizadas": 3,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-11",
+    "ligacoes": 0,
+    "reunioesAgendadas": 6,
+    "reunioesRealizadas": 3,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-12",
+    "ligacoes": 0,
+    "reunioesAgendadas": 6,
+    "reunioesRealizadas": 4,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-13",
+    "ligacoes": 0,
+    "reunioesAgendadas": 4,
+    "reunioesRealizadas": 4,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-14",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-15",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-16",
+    "ligacoes": 0,
+    "reunioesAgendadas": 3,
+    "reunioesRealizadas": 3,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-17",
+    "ligacoes": 0,
+    "reunioesAgendadas": 3,
+    "reunioesRealizadas": 3,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-18",
+    "ligacoes": 0,
+    "reunioesAgendadas": 4,
+    "reunioesRealizadas": 4,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-19",
+    "ligacoes": 0,
+    "reunioesAgendadas": 2,
+    "reunioesRealizadas": 1,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-20",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-21",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-22",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-23",
+    "ligacoes": 0,
+    "reunioesAgendadas": 2,
+    "reunioesRealizadas": 2,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-24",
+    "ligacoes": 0,
+    "reunioesAgendadas": 3,
+    "reunioesRealizadas": 3,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-25",
+    "ligacoes": 0,
+    "reunioesAgendadas": 3,
+    "reunioesRealizadas": 3,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-26",
+    "ligacoes": 0,
+    "reunioesAgendadas": 3,
+    "reunioesRealizadas": 3,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-27",
+    "ligacoes": 0,
+    "reunioesAgendadas": 5,
+    "reunioesRealizadas": 5,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-28",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-29",
+    "ligacoes": 0,
+    "reunioesAgendadas": 0,
+    "reunioesRealizadas": 0,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   },
+   {
+    "date": "2026-11-30",
+    "ligacoes": 0,
+    "reunioesAgendadas": 7,
+    "reunioesRealizadas": 6,
+    "leads": 0,
+    "mql": 0,
+    "sql": 0
+   }
+  ]
+ },
+ "faturamento": {
+  "valorEfetivado": 62763.0,
+  "fobLeads": 29395.17
+ },
+ "observacao": "Totais de ligações (Luis 988, Gustavo 920) e reuniões do Gustavo (25) lançados em 27/11, sem detalhamento diário."
+}

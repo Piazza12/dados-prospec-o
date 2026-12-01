@@ -727,6 +727,21 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   };
   let METAS = JSON.parse(JSON.stringify(DEFAULT_METAS));
 
+  // Metas mensais por mês de referência (cada mês fica "congelado" com a sua meta).
+  // Meses sem linha aqui usam a meta base (METAS). Luis em dezembro: 3 reuniões/dia × 22 dias úteis = 66.
+  const METAS_MES = {
+    "2026-11": {
+      Prospect1: { reunioesAgendadasMes: 42, reunioesRealizadasMes: 42 },
+      Prospect2: { reunioesAgendadasMes: 42, reunioesRealizadasMes: 42 },
+      Luis:      { reunioesAgendadasMes: 57, reunioesRealizadasMes: 57 }
+    },
+    "2026-12": {
+      Prospect1: { reunioesAgendadasMes: 42, reunioesRealizadasMes: 42 },
+      Prospect2: { reunioesAgendadasMes: 42, reunioesRealizadasMes: 42 },
+      Luis:      { reunioesAgendadasMes: 66, reunioesRealizadasMes: 66 }
+    }
+  };
+
   // Funil de Leads (aba Controle de Leads) — lançado manualmente e publicado no data.json (chave FUNIL)
   const DEFAULT_FUNIL = { periodo:"", mql:541, sql:89, cotacoes:236, reunioes:68, efetivadas:19 };
   let FUNIL = Object.assign({}, DEFAULT_FUNIL);
@@ -1148,7 +1163,8 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   const HOLIDAYS = {
     "2026-10-12": "Nossa Senhora Aparecida",
     "2026-11-02": "Finados",
-    "2026-11-20": "Dia da Consciência Negra"
+    "2026-11-20": "Dia da Consciência Negra",
+    "2026-12-25": "Natal"
   };
 
   function isoLocal(d){ return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate()); }
@@ -1603,10 +1619,36 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
     return scale;
   }
 
+  // Meta mensal efetiva do período filtrado: média das metas de cada mês coberto, ponderada pelos dias úteis.
+  // Para um único mês devolve exatamente a meta daquele mês (ex.: Luis dez/2026 = 66).
+  function metaView(person){
+    const base = METAS[person];
+    const ini = document.getElementById("fIni").value;
+    const fim = document.getElementById("fFim").value;
+    if(!ini || !fim) return base;
+    const d0 = new Date(ini+"T00:00:00"), d1 = new Date(fim+"T00:00:00");
+    const fields = ["reunioesAgendadasMes","reunioesRealizadasMes"];
+    const sums = {reunioesAgendadasMes:0, reunioesRealizadasMes:0};
+    let scale = 0;
+    for(let d = new Date(d0); d <= d1; d.setDate(d.getDate()+1)){
+      const iso = isoLocal(d);
+      if(!isBusinessDay(iso)) continue;
+      const bd = businessDaysInMonth(d.getFullYear(), d.getMonth());
+      if(bd <= 0) continue;
+      const ov = (METAS_MES[iso.slice(0,7)]||{})[person] || {};
+      fields.forEach(f=>{ sums[f] += (ov[f] != null ? ov[f] : base[f]) / bd; });
+      scale += 1/bd;
+    }
+    if(scale <= 0) return base;
+    const out = Object.assign({}, base);
+    fields.forEach(f=>{ out[f] = sums[f] / scale; });
+    return out;
+  }
+
   // Quantas reuniões realizadas faltam para cada meta (70/100/130%) no período filtrado
   function faltasMeta(person, real){
     const scale = periodScale();
-    const base = METAS[person].reunioesRealizadasMes;
+    const base = metaView(person).reunioesRealizadasMes;
     return [70,100,130].map(tier=>{
       const alvo = Math.round(base * (tier/100) * scale);
       return {tier, alvo, falta: Math.max(0, alvo - real)};
@@ -1614,7 +1656,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   }
 
   function personMetaAbs(person){
-    const m = METAS[person];
+    const m = metaView(person);
     const days = daysInPeriod(); // dias úteis (seg–sex, sem feriados) no período filtrado
     const scale = periodScale(); // fração de meses de meta cobertos pelo período
     return {
@@ -1660,7 +1702,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
       const t = totalsFor(rows);
       const metaAbs = personMetaAbs(person);
       const scale = periodScale();
-      const m = METAS[person];
+      const m = metaView(person);
 
       let sum=0;
       rateFields.forEach(rf=>{ sum += Math.min(metaPctAnchored(t[rf.key], m[rf.metaField], scale), 999); });
@@ -1675,7 +1717,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
           <div class="s-meta-row">
             <label for="meta-${person}-${rf.metaField}">Meta mensal de reuniões</label>
             <input type="number" min="0" step="1" id="meta-${person}-${rf.metaField}"
-                   value="${METAS[person][rf.metaField]}" data-person="${person}" data-field="${rf.metaField}">
+                   value="${Math.round(m[rf.metaField])}" data-person="${person}" data-field="${rf.metaField}" readonly title="Meta fixada por mês (dez/2026: Luis 3 por dia × 22 dias úteis = 66)">
           </div>
           <div class="s-sub">Meta do período filtrado: <strong>${metaP.toFixed(1).replace('.0','')}</strong> reuniões</div>
         </div>`;

@@ -728,7 +728,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   let METAS = JSON.parse(JSON.stringify(DEFAULT_METAS));
 
   // Metas mensais por mês de referência (cada mês fica "congelado" com a sua meta).
-  // Meses sem linha aqui usam a meta base (METAS). Luis em dezembro: 3 reuniões/dia × 22 dias úteis = 66.
+  // Meses sem linha aqui usam a meta base (METAS). Luis em dezembro: meta de 100% = 51 reuniões (definida pelo líder em 02/12/2026).
   const METAS_MES = {
     "2026-11": {
       Prospect1: { reunioesAgendadasMes: 42, reunioesRealizadasMes: 42 },
@@ -738,7 +738,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
     "2026-12": {
       Prospect1: { reunioesAgendadasMes: 42, reunioesRealizadasMes: 42 },
       Prospect2: { reunioesAgendadasMes: 42, reunioesRealizadasMes: 42 },
-      Luis:      { reunioesAgendadasMes: 66, reunioesRealizadasMes: 66 }
+      Luis:      { reunioesAgendadasMes: 51, reunioesRealizadasMes: 51 }
     }
   };
 
@@ -1717,7 +1717,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
           <div class="s-meta-row">
             <label for="meta-${person}-${rf.metaField}">Meta mensal de reuniões</label>
             <input type="number" min="0" step="1" id="meta-${person}-${rf.metaField}"
-                   value="${Math.round(m[rf.metaField])}" data-person="${person}" data-field="${rf.metaField}" readonly title="Meta fixada por mês (dez/2026: Luis 3 por dia × 22 dias úteis = 66)">
+                   value="${Math.round(m[rf.metaField])}" data-person="${person}" data-field="${rf.metaField}" readonly title="Meta fixada por mês (dez/2026: Luis 100% = 51 reuniões)">
           </div>
           <div class="s-sub">Meta do período filtrado: <strong>${metaP.toFixed(1).replace('.0','')}</strong> reuniões</div>
         </div>`;

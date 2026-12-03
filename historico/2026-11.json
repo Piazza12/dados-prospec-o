@@ -801,7 +801,7 @@
    },
    {
     "date": "2026-11-27",
-    "ligacoes": 0,
+    "ligacoes": 1132,
     "reunioesAgendadas": 5,
     "reunioesRealizadas": 5,
     "leads": 0,
@@ -841,5 +841,5 @@
   "valorEfetivado": 62763.0,
   "fobLeads": 29395.17
  },
- "observacao": "Totais de ligações (Luis 988, Gustavo 920) e reuniões do Gustavo (25) lançados em 27/11, sem detalhamento diário."
+ "observacao": "Totais de ligações (Luis 1.132, Gustavo 920) e reuniões do Gustavo (25) lançados em 27/11, sem detalhamento diário."
 }

@@ -494,6 +494,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
     <input type="file" id="fileInput" accept=".xlsx" class="hidden">
     <button class="btn primary" id="btnImport">📂 Selecionar planilha (controle_prospecção.xlsx)</button>
     <button class="btn hidden" id="btnResync">🔄 Atualizar agora</button>
+    <button class="btn" id="btnExportTop" title="Exporta os dados do período e colaborador selecionados nos filtros">⬇️ Exportar CSV</button>
   </div>
 </div>
 
@@ -2038,15 +2039,15 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
 
   function exportCsv(){
     const rows = getFilteredRows();
-    const header = ["Data","Colaborador","Ligações Realizadas","Reuniões Agendadas","Reuniões Realizadas"];
+    const header = ["Data","Colaborador","Ligações Realizadas","Reuniões Agendadas","Reuniões Realizadas","Leads","MQL","SQL"];
     const lines = [header.join(";")];
     rows.forEach(r=>{
-      lines.push([brDate(r.date), (PERSON_LABELS[r.person]||r.person), r.ligacoes, r.reunioesAgendadas, r.reunioesRealizadas].join(";"));
+      lines.push([brDate(r.date), (PERSON_LABELS[r.person]||r.person), r.ligacoes, r.reunioesAgendadas, r.reunioesRealizadas, r.leads ?? "", r.mql ?? "", r.sql ?? ""].join(";"));
     });
-    const blob = new Blob([lines.join("\n")], {type:"text/csv;charset=utf-8;"});
+    const blob = new Blob(["\ufeff" + lines.join("\r\n")], {type:"text/csv;charset=utf-8;"});
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
-    a.href = url; a.download = "prospeccao_conexlog.csv";
+    a.href = url; a.download = "prospeccao_conexlog_" + document.getElementById("fIni").value + "_a_" + document.getElementById("fFim").value + ".csv";
     document.body.appendChild(a); a.click(); document.body.removeChild(a);
     URL.revokeObjectURL(url);
   }
@@ -2129,6 +2130,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
       });
 
       document.getElementById("btnExport").addEventListener("click", exportCsv);
+      document.getElementById("btnExportTop").addEventListener("click", exportCsv);
       document.getElementById("btnReset").addEventListener("click", ()=>{
         const ini = document.getElementById("fIni").value;
         const fim = document.getElementById("fFim").value;
